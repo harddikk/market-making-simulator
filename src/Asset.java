@@ -34,4 +34,8 @@ public class Asset {
     public double calculateExpectedValue() {
         return ((highValue*highProbability) + (lowValue*(1-highProbability)));
     }
+
+    public double getHighValue() {
+        return highValue;
+    }
 }

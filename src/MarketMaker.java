@@ -43,6 +43,6 @@ public class MarketMaker {
 
     public boolean isInformedTradeProfitable() {
         // x < x(critical)
-        return (informedProbability < calculateCriticalProbability());
+        return calculateAsk() < highValue || calculateBid() > lowValue;
     }
 }
